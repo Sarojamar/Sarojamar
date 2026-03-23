@@ -29,7 +29,6 @@ const amaresh = {
   username: "Sarojamar",
   location: "India 🇮🇳",
   role: "Full Stack Developer",
-  passions: ["Building Beautiful UIs", "Clean Architecture", "Open Source"],
   currentlyBuilding: "Futuristic Portfolio with React + TypeScript + Framer Motion",
   currentlyLearning: ["Next.js", "Three.js", "System Design"],
   funFact: "I turn coffee ☕ into clean, animated code 🎨",
